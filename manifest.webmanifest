@@ -1,0 +1,16 @@
+{
+  "name": "Fethiye Lovers Rent A Car Showroom",
+  "short_name": "Showroom",
+  "start_url": ".",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#062a1a",
+  "theme_color": "#062a1a",
+  "icons": [
+    {
+      "src": "icons/car.svg",
+      "sizes": "256x256",
+      "type": "image/svg+xml"
+    }
+  ]
+}
